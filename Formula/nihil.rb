@@ -5,21 +5,24 @@ class Nihil < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nihillang/nihil/releases/download/v4.16.0/nihil-macos-arm64.tar.gz"
-      sha256 "ca8f559e7d6d392996074c3b57b9db1ea8fdbc80d8fc0a8d19126d032f3607f6"
+      url "https://github.com/nihillang/nihil/releases/download/v4.17.0/nihil-macos-arm64.tar.gz"
+      sha256 "dbb771cb0bd22e024f13e1b38dede3adcc7ada94fbb0be172114d510e209eec2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nihillang/nihil/releases/download/v4.16.0/nihil-linux-x86_64.tar.gz"
-      sha256 "15decf37fa746d672fa3294d45da5bb61e437dc3b5c3e2e1fa45176c98fa7840"
+      url "https://github.com/nihillang/nihil/releases/download/v4.17.0/nihil-linux-x86_64.tar.gz"
+      sha256 "8dcbdbde22437e23039012c268c8a38128628aea8b612d7a9a4850c8dfdf0021"
+    end
+    on_arm do
+      url "https://github.com/nihillang/nihil/releases/download/v4.17.0/nihil-linux-arm64.tar.gz"
+      sha256 "57397fb9ec2a53693bb2f7f437568cea45d5fa36ab15f061103e1aa4eb74493c"
     end
   end
 
   def install
-    odie "Nihil supports macOS on Apple silicon and Linux on x86_64" if OS.mac? && Hardware::CPU.intel?
-    odie "Nihil supports macOS on Apple silicon and Linux on x86_64" if OS.linux? && Hardware::CPU.arm?
+    odie "Nihil supports macOS on Apple silicon, and Linux on x86_64 and on ARM64" if OS.mac? && Hardware::CPU.intel?
     prefix.install Dir["*"]
   end
 
@@ -29,6 +32,11 @@ class Nihil < Formula
         Compiling needs the Xcode Command Line Tools (xcode-select --install).
         The IDE: nihil ide
       EOS
+    end
+    on_linux do
+      on_arm do
+        "Compiling needs as and ld (binutils)."
+      end
     end
   end
 
