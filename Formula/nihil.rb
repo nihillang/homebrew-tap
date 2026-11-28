@@ -1,7 +1,6 @@
 class Nihil < Formula
   desc "Programming language with no keywords, compiled straight to native code"
   homepage "https://nihil-lang.dev"
-  version "4.16.0"
   license "MIT"
 
   on_macos do
