@@ -5,19 +5,19 @@ class Nihil < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nihillang/nihil/releases/download/v4.18.1/nihil-macos-arm64.tar.gz"
-      sha256 "48bda2e3392ce07d2132581dc8a99027b73d9735abe300bd32a159c34c39a9c2"
+      url "https://github.com/nihillang/nihil/releases/download/v4.19.0/nihil-macos-arm64.tar.gz"
+      sha256 "839a0652f122f80d79d6ec0dcb0af1cb50ed0a720d104d2882152a550fc587ac"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nihillang/nihil/releases/download/v4.18.1/nihil-linux-x86_64.tar.gz"
-      sha256 "a19dbd67178ddba1d879c56fcd37a3edbfd93a4eab1f91822b1e1de4d07d2c7e"
+      url "https://github.com/nihillang/nihil/releases/download/v4.19.0/nihil-linux-x86_64.tar.gz"
+      sha256 "2799bf0d20c7df00662d6e37a69c152f81a936e1a952b3b6ae2ce282df4609e2"
     end
     on_arm do
-      url "https://github.com/nihillang/nihil/releases/download/v4.18.1/nihil-linux-arm64.tar.gz"
-      sha256 "31e0dfbf219af5822600a7d614a86e8a4e176638483631913caff781b05aecf9"
+      url "https://github.com/nihillang/nihil/releases/download/v4.19.0/nihil-linux-arm64.tar.gz"
+      sha256 "d54b306eb7950f1c2bbeb9791c7db656b1f6329f90fb4a1c7ec6156e20fbef41"
     end
   end
 
